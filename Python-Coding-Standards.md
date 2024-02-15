@@ -5,7 +5,7 @@ This project follows the ROS2 Python coding standards:
 Tooling:
 * Linters: 
     * [`ruff`](https://github.com/astral-sh/ruff)
-    * [`pydoclint`](https://github.com/jsh9/pydoclint)
+    * [`pydoclint`](https://github.com/jsh9/pydoclint) `--style=google`
 * Formatter: `ruff format` with `quote-style = "single"`
     * (ROS2 style requires single quote strings)
 * Type hints?: Yes!
