@@ -37,5 +37,5 @@
 ## Shutting down
 1. Return all switches to manual position.
 2. Power off the main board.
-3. Record any bugs or mechanical issues observed during operation in the **OperatorNotebook**: link available through Teams.
+3. Record any bugs, mechanical issues, or other relevant observations, in the **OperatorNotebook**: link available through Teams.
 4. If you notice any problems that may result in a safety issue, contact an instructor.
