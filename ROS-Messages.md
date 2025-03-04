@@ -20,8 +20,8 @@
 
 ## PointStamped
 
-<small>Frontend: `clicked_point`</small>
-<small>Backend: `clicked_point`</small>
+- Frontend: `clicked_point`
+- Backend: `clicked_point`
 
 **Uses:**
 - Defining a destination for navigation
