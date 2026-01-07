@@ -7,6 +7,12 @@ This guide will cover how to set up and configure the remote dashboard on a fres
 - An [AWS](https://aws.amazon.com/) account
 - Access to the JACart Github organization
 
+# Need Help?
+
+This documentation was written after the remote dashboard was developed and hosted. It could be the case that you may encounter issues during setup that were not mentioned here.
+
+If you are having difficulties, feel free to reach out to Barrett Crusse (cvillebear+jacart-help@gmail.com).
+
 # AWS Setup
 
 To begin, log into the AWS account that the remote server will be associated with.
@@ -173,9 +179,3 @@ If everything works, you should be good to go. When a cart is taken out to test,
 - Access the remote dashboard on a separate device
 - You should see a cart named "James" listed in the remote dashboard
 - Once the cart begins navigating, you should see its location update as it moves
-
-# Need Help?
-
-This documentation was written after the remote dashboard was developed and hosted. It could be the case that you may encounter issues during setup that were not mentioned here.
-
-If you are having difficulties, feel free to reach out to Barrett Crusse (cvillebear+jacart-help@gmail.com).
